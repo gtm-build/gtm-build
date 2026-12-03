@@ -68,8 +68,6 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 ![Python](https://img.shields.io/badge/Python-%E2%98%85%E2%98%85%E2%98%85-3776AB?logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%E2%98%85%E2%98%85-F05032?logo=git&logoColor=white)
 
-[![My contribution graph](https://ghchart.rshah.org/gtm-build)](https://github.com/gtm-build)
-
 ---
 
 ## Currently
