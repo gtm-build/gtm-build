@@ -42,20 +42,20 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 
 ![GA4](https://img.shields.io/badge/GA4-%E2%98%85%E2%98%85%E2%98%85-E37400?logo=googleanalytics&logoColor=white)
 ![Tag Manager](https://img.shields.io/badge/Tag%20Manager-%E2%98%85%E2%98%85%E2%98%85-246FDB?logo=googletagmanager&logoColor=white)
-![Search Console](https://img.shields.io/badge/Search%20Console-%E2%98%85%E2%98%85%E2%98%85-458CF5?logo=googlesearchconsole&logoColor=white)
-![Bing Webmaster](https://img.shields.io/badge/Bing%20Webmaster-%E2%98%85%E2%98%85-008373)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-%E2%98%85%E2%98%85%E2%98%85-4285F4?logo=looker&logoColor=white)
 ![BigQuery](https://img.shields.io/badge/BigQuery-%E2%98%85%E2%98%85-669DF6?logo=googlebigquery&logoColor=white)
 ![Microsoft Clarity](https://img.shields.io/badge/Microsoft%20Clarity-%E2%98%85%E2%98%85-0078D4)
-![PageSpeed](https://img.shields.io/badge/PageSpeed-%E2%98%85%E2%98%85-4285F4?logo=pagespeedinsights&logoColor=white)
 ![Hotjar](https://img.shields.io/badge/Hotjar-%E2%98%85%E2%98%85-FF3C00?logo=hotjar&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-%E2%98%85%E2%98%85-E97627)
 ![Power BI](https://img.shields.io/badge/Power%20BI-%E2%98%85%E2%98%85-F2C811)
 
 **SEO and web**
 
+![Search Console](https://img.shields.io/badge/Search%20Console-%E2%98%85%E2%98%85%E2%98%85-458CF5?logo=googlesearchconsole&logoColor=white)
+![Bing Webmaster](https://img.shields.io/badge/Bing%20Webmaster-%E2%98%85%E2%98%85-008373)
 ![Semrush](https://img.shields.io/badge/Semrush-%E2%98%85%E2%98%85%E2%98%85-FF642D?logo=semrush&logoColor=white)
 ![Screaming Frog](https://img.shields.io/badge/Screaming%20Frog-%E2%98%85%E2%98%85-4BA32F)
+![PageSpeed](https://img.shields.io/badge/PageSpeed-%E2%98%85%E2%98%85-4285F4?logo=pagespeedinsights&logoColor=white)
 ![Webflow](https://img.shields.io/badge/Webflow-%E2%98%85%E2%98%85-146EF5?logo=webflow&logoColor=white)
 
 **AI and automation**
@@ -67,6 +67,8 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 ![Make](https://img.shields.io/badge/Make-%E2%98%85%E2%98%85-6D00CC?logo=make&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-%E2%98%85%E2%98%85%E2%98%85-3776AB?logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-%E2%98%85%E2%98%85-F05032?logo=git&logoColor=white)
+
+[![My GitHub streak](https://streak-stats.demolab.com?user=gtm-build&hide_border=true)](https://github.com/gtm-build)
 
 ---
 
