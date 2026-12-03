@@ -1,8 +1,12 @@
-# Adnan Ashraf
+# I'm Adnan
 
-Marketing engineering for B2B go-to-market.
+**Marketing engineering and GTM for B2B SaaS.**
 
-I build demand generation engines for B2B SaaS. Building it means owning HubSpot architecture, paid media, outbound/inbound motion, ABM and AIO/SEO, and AI-enabled workflows that multiply output. The repos below are the engineering side of that work.
+[![My contribution graph](https://ghchart.rshah.org/gtm-build)](https://github.com/gtm-build)
+
+I build demand generation engines for B2B SaaS. Building it means owning HubSpot architecture, paid media, outbound and inbound motion, ABM and AIO/SEO, and AI-enabled workflows that multiply output. The repos below are the engineering side of that work.
+
+---
 
 ## Currently
 
@@ -10,9 +14,9 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 - Running demand generation for B2B SaaS end to end: the strategy, the stack, the campaigns and the pipeline, not one slice of it.
 - Putting AI agents on real marketing work and keeping them honest: what they speed up, what they get wrong, what they should never touch.
 
-## Go-to-market
+---
 
-A selection of the tools I use to size a market, find the accounts in it, and check the tracking before a campaign goes out.
+## Go-to-market
 
 | Repo | What it does |
 | :- | :- |
@@ -22,8 +26,6 @@ A selection of the tools I use to size a market, find the accounts in it, and ch
 
 ## AI workflows
 
-A selection of the AI workflows I run day to day, packaged so you can take one and run it.
-
 | Repo | What it does |
 | :- | :- |
 | [Claude Code Skills](https://github.com/gtm-build/claude-code-skills) | Add-ons for Claude Code. The first one checks that every question you ask gets answered, and warns you when one is skipped |
@@ -32,4 +34,4 @@ A selection of the AI workflows I run day to day, packaged so you can take one a
 | [Second Opinion CLI](https://github.com/gtm-build/second-opinion-cli) | Gets an independent review of any draft, plan or code from DeepSeek, Kimi or Gemini, and tracks the cost of every call |
 | [LLM Cost Meter](https://github.com/gtm-build/llm-cost-meter) | Shows what each part of your program spends on Claude |
 
-Last updated: 2026-12-02
+Last updated: 2026-12-03
