@@ -2,9 +2,32 @@
 
 **Marketing engineering and GTM for B2B SaaS.**
 
-[![My contribution graph](https://ghchart.rshah.org/gtm-build)](https://github.com/gtm-build)
+I build demand generation engines for B2B SaaS. Building it means owning HubSpot architecture, paid media, outbound and inbound motion, ABM and AIO/SEO, and AI-enabled workflows that multiply output.
 
-I build demand generation engines for B2B SaaS. Building it means owning HubSpot architecture, paid media, outbound and inbound motion, ABM and AIO/SEO, and AI-enabled workflows that multiply output. The repos below are the engineering side of that work.
+### Stack
+
+**Marketing**
+
+![HubSpot](https://img.shields.io/badge/HubSpot-%E2%98%85%E2%98%85%E2%98%85-FF7A59?logo=hubspot&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google%20Ads-%E2%98%85%E2%98%85%E2%98%85-4285F4?logo=googleads&logoColor=white)
+![GA4](https://img.shields.io/badge/GA4-%E2%98%85%E2%98%85%E2%98%85-E37400?logo=googleanalytics&logoColor=white)
+![Tag Manager](https://img.shields.io/badge/Tag%20Manager-%E2%98%85%E2%98%85%E2%98%85-246FDB?logo=googletagmanager&logoColor=white)
+![Search Console](https://img.shields.io/badge/Search%20Console-%E2%98%85%E2%98%85-458CF5?logo=googlesearchconsole&logoColor=white)
+
+**Data and enrichment**
+
+![DataForSEO](https://img.shields.io/badge/DataForSEO-%E2%98%85%E2%98%85%E2%98%85-1A73E8)
+![lemlist](https://img.shields.io/badge/lemlist-%E2%98%85%E2%98%85-0B5CFF)
+![MillionVerifier](https://img.shields.io/badge/MillionVerifier-%E2%98%85%E2%98%85-00A389)
+![Apollo](https://img.shields.io/badge/Apollo-%E2%98%85%E2%98%85-2B2F6B)
+
+**Build**
+
+![Python](https://img.shields.io/badge/Python-%E2%98%85%E2%98%85%E2%98%85-3776AB?logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-%E2%98%85%E2%98%85%E2%98%85-D97757?logo=claude&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%E2%98%85%E2%98%85-F05032?logo=git&logoColor=white)
+
+[![My contribution graph](https://ghchart.rshah.org/gtm-build)](https://github.com/gtm-build)
 
 ---
 
