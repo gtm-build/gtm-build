@@ -18,6 +18,7 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 ![Outreach](https://img.shields.io/badge/Outreach-%E2%98%85%E2%98%85%E2%98%85-5952FF)
 ![Sales Navigator](https://img.shields.io/badge/Sales%20Navigator-%E2%98%85%E2%98%85%E2%98%85-0A66C2)
 ![Cognism](https://img.shields.io/badge/Cognism-%E2%98%85%E2%98%85-2C2E8C)
+![Lusha](https://img.shields.io/badge/Lusha-%E2%98%85%E2%98%85-1B2A4E)
 ![Apollo](https://img.shields.io/badge/Apollo-%E2%98%85%E2%98%85%E2%98%85-2B2F6B)
 ![DataForSEO](https://img.shields.io/badge/DataForSEO-%E2%98%85%E2%98%85%E2%98%85-1A73E8)
 ![lemlist](https://img.shields.io/badge/lemlist-%E2%98%85%E2%98%85%E2%98%85-0B5CFF)
