@@ -33,6 +33,8 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 **Paid media**
 
 ![Google Ads](https://img.shields.io/badge/Google%20Ads-%E2%98%85%E2%98%85%E2%98%85-4285F4?logo=googleads&logoColor=white)
+![Microsoft Ads](https://img.shields.io/badge/Microsoft%20Ads-%E2%98%85%E2%98%85%E2%98%85-00A4EF)
+![Bing Ads](https://img.shields.io/badge/Bing%20Ads-%E2%98%85%E2%98%85%E2%98%85-008373)
 ![LinkedIn Ads](https://img.shields.io/badge/LinkedIn%20Ads-%E2%98%85%E2%98%85%E2%98%85-0A66C2)
 ![Meta Ads](https://img.shields.io/badge/Meta%20Ads-%E2%98%85%E2%98%85-0866FF?logo=meta&logoColor=white)
 
