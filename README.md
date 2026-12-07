@@ -8,65 +8,65 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 
 **CRM and marketing automation**
 
-![HubSpot](https://img.shields.io/badge/HubSpot-%E2%98%85%E2%98%85%E2%98%85-FF7A59?logo=hubspot&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-%E2%98%85%E2%98%85%E2%98%85-00A1E0)
-![Marketing Cloud](https://img.shields.io/badge/Marketing%20Cloud-%E2%98%85%E2%98%85-00A1E0)
-![Zoho](https://img.shields.io/badge/Zoho-%E2%98%85%E2%98%85-C8202F?logo=zoho&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=hubspot&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![Marketing Cloud](https://img.shields.io/badge/Marketing%20Cloud-%E2%98%85%E2%98%85-1f2328)
+![Zoho](https://img.shields.io/badge/Zoho-%E2%98%85%E2%98%85-1f2328?logo=zoho&logoColor=white)
 
 **Outbound and data**
 
-![Outreach](https://img.shields.io/badge/Outreach-%E2%98%85%E2%98%85%E2%98%85-5952FF)
-![Sales Navigator](https://img.shields.io/badge/Sales%20Navigator-%E2%98%85%E2%98%85%E2%98%85-0A66C2)
-![Cognism](https://img.shields.io/badge/Cognism-%E2%98%85%E2%98%85-2C2E8C)
-![Lusha](https://img.shields.io/badge/Lusha-%E2%98%85%E2%98%85-1B2A4E)
-![Apollo](https://img.shields.io/badge/Apollo-%E2%98%85%E2%98%85%E2%98%85-2B2F6B)
-![DataForSEO](https://img.shields.io/badge/DataForSEO-%E2%98%85%E2%98%85%E2%98%85-1A73E8)
-![lemlist](https://img.shields.io/badge/lemlist-%E2%98%85%E2%98%85%E2%98%85-0B5CFF)
-![MillionVerifier](https://img.shields.io/badge/MillionVerifier-%E2%98%85%E2%98%85%E2%98%85-00A389)
+![Outreach](https://img.shields.io/badge/Outreach-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![Sales Navigator](https://img.shields.io/badge/Sales%20Navigator-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![Cognism](https://img.shields.io/badge/Cognism-%E2%98%85%E2%98%85-1f2328)
+![Lusha](https://img.shields.io/badge/Lusha-%E2%98%85%E2%98%85-1f2328)
+![Apollo](https://img.shields.io/badge/Apollo-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![DataForSEO](https://img.shields.io/badge/DataForSEO-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![lemlist](https://img.shields.io/badge/lemlist-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![MillionVerifier](https://img.shields.io/badge/MillionVerifier-%E2%98%85%E2%98%85%E2%98%85-1f2328)
 
 **Email infrastructure and deliverability**
 
-![Maildoso](https://img.shields.io/badge/Maildoso-%E2%98%85%E2%98%85-1F2A44)
-![MailReach](https://img.shields.io/badge/MailReach-%E2%98%85%E2%98%85-2563EB)
-![Resend](https://img.shields.io/badge/Resend-%E2%98%85%E2%98%85-000000?logo=resend&logoColor=white)
-![Porkbun](https://img.shields.io/badge/Porkbun-%E2%98%85%E2%98%85-EF7878?logo=porkbun&logoColor=white)
+![Maildoso](https://img.shields.io/badge/Maildoso-%E2%98%85%E2%98%85-1f2328)
+![MailReach](https://img.shields.io/badge/MailReach-%E2%98%85%E2%98%85-1f2328)
+![Resend](https://img.shields.io/badge/Resend-%E2%98%85%E2%98%85-1f2328?logo=resend&logoColor=white)
+![Porkbun](https://img.shields.io/badge/Porkbun-%E2%98%85%E2%98%85-1f2328?logo=porkbun&logoColor=white)
 
 **Paid media**
 
-![Google Ads](https://img.shields.io/badge/Google%20Ads-%E2%98%85%E2%98%85%E2%98%85-4285F4?logo=googleads&logoColor=white)
-![Microsoft Advertising](https://img.shields.io/badge/Microsoft%20Advertising-%E2%98%85%E2%98%85%E2%98%85-00A4EF)
-![LinkedIn Ads](https://img.shields.io/badge/LinkedIn%20Ads-%E2%98%85%E2%98%85%E2%98%85-0A66C2)
-![Meta Ads](https://img.shields.io/badge/Meta%20Ads-%E2%98%85%E2%98%85-0866FF?logo=meta&logoColor=white)
+![Google Ads](https://img.shields.io/badge/Google%20Ads-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=googleads&logoColor=white)
+![Microsoft Advertising](https://img.shields.io/badge/Microsoft%20Advertising-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![LinkedIn Ads](https://img.shields.io/badge/LinkedIn%20Ads-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![Meta Ads](https://img.shields.io/badge/Meta%20Ads-%E2%98%85%E2%98%85-1f2328?logo=meta&logoColor=white)
 
 **Analytics and tracking**
 
-![GA4](https://img.shields.io/badge/GA4-%E2%98%85%E2%98%85%E2%98%85-E37400?logo=googleanalytics&logoColor=white)
-![Tag Manager](https://img.shields.io/badge/Tag%20Manager-%E2%98%85%E2%98%85%E2%98%85-246FDB?logo=googletagmanager&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-%E2%98%85%E2%98%85%E2%98%85-4285F4?logo=looker&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-%E2%98%85%E2%98%85-669DF6?logo=googlebigquery&logoColor=white)
-![Microsoft Clarity](https://img.shields.io/badge/Microsoft%20Clarity-%E2%98%85%E2%98%85-0078D4)
-![Hotjar](https://img.shields.io/badge/Hotjar-%E2%98%85%E2%98%85-FF3C00?logo=hotjar&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-%E2%98%85%E2%98%85-E97627)
-![Power BI](https://img.shields.io/badge/Power%20BI-%E2%98%85%E2%98%85-F2C811)
+![GA4](https://img.shields.io/badge/GA4-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=googleanalytics&logoColor=white)
+![Tag Manager](https://img.shields.io/badge/Tag%20Manager-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=googletagmanager&logoColor=white)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=looker&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-%E2%98%85%E2%98%85-1f2328?logo=googlebigquery&logoColor=white)
+![Microsoft Clarity](https://img.shields.io/badge/Microsoft%20Clarity-%E2%98%85%E2%98%85-1f2328)
+![Hotjar](https://img.shields.io/badge/Hotjar-%E2%98%85%E2%98%85-1f2328?logo=hotjar&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-%E2%98%85%E2%98%85-1f2328)
+![Power BI](https://img.shields.io/badge/Power%20BI-%E2%98%85%E2%98%85-1f2328)
 
 **SEO and web**
 
-![Search Console](https://img.shields.io/badge/Search%20Console-%E2%98%85%E2%98%85%E2%98%85-458CF5?logo=googlesearchconsole&logoColor=white)
-![Bing Webmaster](https://img.shields.io/badge/Bing%20Webmaster-%E2%98%85%E2%98%85-008373)
-![Semrush](https://img.shields.io/badge/Semrush-%E2%98%85%E2%98%85%E2%98%85-FF642D?logo=semrush&logoColor=white)
-![Screaming Frog](https://img.shields.io/badge/Screaming%20Frog-%E2%98%85%E2%98%85-4BA32F)
-![PageSpeed](https://img.shields.io/badge/PageSpeed-%E2%98%85%E2%98%85-4285F4?logo=pagespeedinsights&logoColor=white)
-![Webflow](https://img.shields.io/badge/Webflow-%E2%98%85%E2%98%85-146EF5?logo=webflow&logoColor=white)
+![Search Console](https://img.shields.io/badge/Search%20Console-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=googlesearchconsole&logoColor=white)
+![Bing Webmaster](https://img.shields.io/badge/Bing%20Webmaster-%E2%98%85%E2%98%85-1f2328)
+![Semrush](https://img.shields.io/badge/Semrush-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=semrush&logoColor=white)
+![Screaming Frog](https://img.shields.io/badge/Screaming%20Frog-%E2%98%85%E2%98%85-1f2328)
+![PageSpeed](https://img.shields.io/badge/PageSpeed-%E2%98%85%E2%98%85-1f2328?logo=pagespeedinsights&logoColor=white)
+![Webflow](https://img.shields.io/badge/Webflow-%E2%98%85%E2%98%85-1f2328?logo=webflow&logoColor=white)
 
 **AI and automation**
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-%E2%98%85%E2%98%85%E2%98%85-D97757?logo=claude&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-%E2%98%85%E2%98%85%E2%98%85-412991)
-![Codex](https://img.shields.io/badge/Codex-%E2%98%85%E2%98%85-412991)
-![n8n](https://img.shields.io/badge/n8n-%E2%98%85%E2%98%85-EA4B71?logo=n8n&logoColor=white)
-![Make](https://img.shields.io/badge/Make-%E2%98%85%E2%98%85-6D00CC?logo=make&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%E2%98%85%E2%98%85%E2%98%85-3776AB?logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%E2%98%85%E2%98%85-F05032?logo=git&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=claude&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-%E2%98%85%E2%98%85%E2%98%85-1f2328)
+![Codex](https://img.shields.io/badge/Codex-%E2%98%85%E2%98%85-1f2328)
+![n8n](https://img.shields.io/badge/n8n-%E2%98%85%E2%98%85-1f2328?logo=n8n&logoColor=white)
+![Make](https://img.shields.io/badge/Make-%E2%98%85%E2%98%85-1f2328?logo=make&logoColor=white)
+![Python](https://img.shields.io/badge/Python-%E2%98%85%E2%98%85%E2%98%85-1f2328?logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-%E2%98%85%E2%98%85-1f2328?logo=git&logoColor=white)
 
 [![My GitHub streak](https://streak-stats.demolab.com?user=gtm-build&hide_border=true)](https://github.com/gtm-build)
 
