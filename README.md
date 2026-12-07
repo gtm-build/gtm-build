@@ -87,6 +87,7 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 | [Target Market Heat Map](https://github.com/gtm-build/target-market-heat-map) | Shows where a target market is densest, with one ranked list of metro areas for the US and one for Canada, from public counts, and your accounts on top. Five industries ready to run |
 | [Lead Enrichment](https://github.com/gtm-build/lead-enrichment) | Turns a list of company names into verified email leads, with a test before every paid lookup and a reason for every row it holds back |
 | [Martech Tracking Checks](https://github.com/gtm-build/martech-tracking-checks) | Catches a campaign link that breaks your UTM rules, or a Tag Manager tag that loads too late, before the campaign goes out |
+| [Funnel Tracking QA](https://github.com/gtm-build/funnel-tracking-qa) | Tests every funnel path before you spend: fills the form with a test lead, checks it reaches the CRM with its source, and names the redirect that drops your tags |
 
 ## AI workflows
 
@@ -98,4 +99,4 @@ I build demand generation engines for B2B SaaS. Building it means owning HubSpot
 | [Second Opinion CLI](https://github.com/gtm-build/second-opinion-cli) | Gets an independent review of any draft, plan or code from DeepSeek, Kimi or Gemini, and tracks the cost of every call |
 | [LLM Cost Meter](https://github.com/gtm-build/llm-cost-meter) | Shows what each part of your program spends on Claude |
 
-Last updated: 2026-12-03
+Last updated: 2026-12-07
